@@ -1,6 +1,6 @@
 # On Maximizing the Euclidean Distance Between Adjacent Vertices in Drawings of Small Area
 
-**Author:** Cobbie Coban  
+**Author:** Benjamin Coban  
 **Thesis:** Master of Science in Computer Science  
 **Conference context:** GD 2022 Live Challenge
 
